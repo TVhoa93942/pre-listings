@@ -1,0 +1,19 @@
+{
+  "mode": "rental-showcase",
+  "status": "leased",
+  "slug": "golden-oaks-1206",
+  "url": "https://tvhoa93942.github.io/pre-listings/rent/golden-oaks-1206/",
+  "address": "1206 Golden Oaks Lane, Monterey, CA 93940",
+  "community": "Golden Oaks",
+  "beds": 2, "baths": 2, "sqft_approx": 1370,
+  "sqft_source": "AppFolio unit record (Giraffe360 plan shows 1,576 GLA)",
+  "rent_monthly": 3600, "deposit": 3600, "lease_start": "2026-11-01",
+  "rent_source": "AppFolio market rent and deposit paid",
+  "features": ["View toward Monterey Bay", "Two living rooms", "Two fireplaces", "Two balconies", "Stainless range, hood, dishwasher, refrigerator", "Dining room", "Two full baths", "Mirrored closets", "Community pool and clubhouse"],
+  "tour_url": "https://tour.giraffe360.com/854aab6413234d2da7b47e611fde1c31/?v=NjE5NUc2LTM2LTQsLTIsMTcy",
+  "property_card": "https://app.propertycards.ai/recoe7HquXuxg564x",
+  "ghl_webhook": "",
+  "rent_survey_form": "https://api.leadconnectorhq.com/widget/form/2adw2wnjpbcfRLpi1KXM",
+  "brand": "Phillips Property Management / Phillips Real Estate, DRE #00625289",
+  "photos_source": "Giraffe360 stills CAM06195G6-PR0036 (bath and closet shots left out)"
+}

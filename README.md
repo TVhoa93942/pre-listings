@@ -1,8 +1,15 @@
 # pre-listings — Phillips Real Estate property websites
 
-One folder per property, served by GitHub Pages at `https://homes.billandred.com/<slug>/`
-(and `https://tvhoa93942.github.io/pre-listings/<slug>/` until the custom domain is connected).
+Master listings site on GitHub Pages: `https://tvhoa93942.github.io/pre-listings/`
+(target custom domain: phillipsremonterey.com, once DNS is pointed).
 
-Built by the `pre-listing-engine` skill in the "PRE Sales & CMAs" Claude project. Each folder holds
-`index.html`, `img/`, `qr.png`, `qr.svg` and the `site.json` it was built from. `index.html` at the
-root is the listings directory. Do not hand-edit a property page: change its `site.json`, rebuild, commit.
+Built by the **Listing Launch** skill.
+
+- `index.html` — listings directory (one card per active or showcase page)
+- `sale/<community>-<unit>/` — for-sale pages
+- `rent/<community>-<unit>/` — rental pages (e.g. `rent/golden-oaks-1206/`)
+- `communities/<community>/img|media/` — shared community photos and films, referenced by every unit page in that complex
+- `cma/`, `2107-golden-oaks-buyer-cma/` — earlier CMA pages
+
+Each listing folder holds `index.html`, `img/`, `qr.png`, `qr.svg` and the `site.json` it was built from.
+Change `site.json` and rebuild rather than hand-editing numbers in the HTML.
