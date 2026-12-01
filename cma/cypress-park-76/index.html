@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>820 Casanova #76 · Your Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, trusted local broker; clear money talk for a seller deciding from afar
+   IDEA: a Phillips Real Estate listing brochure that turns into a working sell-or-hold calculator
+   PICTURE: the unit's own photo up top; the live "sell now vs. hold" result, large, beside the sliders
+   COLOUR and TYPE: PRE forest green #184c1a, leaf #548235, gold #fde081 accent, cream; Open Sans
+   LAYOUT: full-bleed green bands; hero, value, evidence, calculator, weigh, who we are */
+:root{color-scheme:light dark;--g:#184c1a;--leaf:#548235;--gold:#fde081;--gd:#c9a227;--red:#b0392f;
+--bg:light-dark(#ffffff,#0f1a10);--soft:light-dark(#fff6da,#1a2a1b);--ink:light-dark(#1d241e,#ecefe9);--mute:light-dark(#5b665d,#a9b3aa);--line:light-dark(#e4e7e2,#2a3a2b);--card:light-dark(#fff,#152316);--gt:light-dark(#184c1a,#9fd27a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Open Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}h2{font-size:clamp(26px,3.4vw,40px);color:var(--gt);font-weight:800}
+h3{font-size:18px;color:var(--gt)}p{margin:.5em 0}.mute{color:var(--mute)}.small{font-size:13px;color:var(--mute)}
+.hero{background:var(--g);color:#fff6da;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:560px}
+.hero .txt{padding:clamp(28px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.brand{color:var(--gold);font-weight:800;font-size:14px}.hero h1{font-size:clamp(34px,4.6vw,52px);color:#fff;font-weight:800}
+.hero .addr{color:var(--gold);font-weight:700;font-size:18px}.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.price{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--gold);line-height:1;white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.pill{background:rgba(255,255,255,.08);border:1px solid rgba(253,224,129,.35);border-radius:10px;padding:10px 14px}
+.pill b{display:block;color:var(--gold);font-size:20px}.pill span{font-size:13px}
+.trust{background:var(--soft);border-bottom:1px solid var(--line)}.trust .wrap{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.trust b{color:var(--gt)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.card.red{border-top:5px solid var(--red)}.card.grn{border-top:5px solid var(--leaf)}.card.gld{border-top:5px solid var(--gd)}
+.comps{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:20px}
+.comp{flex:0 0 min(360px,86vw);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ph{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:220px}.ph img{flex:0 0 100%;height:220px;object-fit:cover;scroll-snap-align:start}
+.comp .bd{padding:14px 16px}.tag{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px;color:#fff}
+.t-sold{background:var(--g)}.t-act{background:var(--leaf)}.t-can{background:var(--red)}.t-info{background:#8a8a8a}
+.comp .pr{font-size:26px;font-weight:800;color:var(--gt);margin:6px 0 2px}.nav{display:flex;gap:10px;justify-content:flex-end}
+button{font:inherit;cursor:pointer}.nb{min-width:44px;min-height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:16px}th{background:var(--g);color:#fff;text-align:left;padding:9px 10px;font-weight:700}
+td{padding:9px 10px;border-bottom:1px solid var(--line)}td.n,th.n{text-align:right;white-space:nowrap}tr.subj td{background:var(--soft);font-weight:700}
+.calc{background:var(--soft)}.cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;margin-top:22px;align-items:start}
+.ctl{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.row{padding:10px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row label{display:flex;justify-content:space-between;font-weight:600;font-size:15px;gap:10px}
+.row output{color:var(--gt);font-weight:800;white-space:nowrap}input[type=range]{width:100%;height:44px;accent-color:var(--g)}
+input[type=number]{font:inherit;font-size:16px;width:140px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.reset{margin-top:10px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--g);background:transparent;color:var(--gt);font-weight:700}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.side{border-radius:12px;padding:16px 18px;background:var(--card);border:1px solid var(--line)}.side.s{border-top:6px solid var(--red)}.side.h{border-top:6px solid var(--g)}
+.side .big{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1.05;white-space:nowrap}.side.s .big{color:var(--red)}.side.h .big{color:var(--gt)}
+.verdict{margin-top:14px;background:var(--g);color:#fff6da;border-radius:12px;padding:14px 18px}.verdict b{color:var(--gold)}
+.fig{position:relative;min-height:300px;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.bars{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.bar{display:grid;grid-template-columns:52px minmax(0,1fr) 78px;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.bar i{display:block;height:16px;border-radius:4px}.bar span{text-align:right;font-weight:700;white-space:nowrap}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;padding-bottom:8px}.gal figure{margin:0;flex:0 0 min(460px,84vw);scroll-snap-align:start}.gal img{width:100%;height:300px;object-fit:cover;border-radius:12px;display:block}.gal figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.loc img{width:100%;border-radius:12px;border:1px solid var(--line);margin-top:18px}
+.foot{background:var(--g);color:#fff6da}.foot a{color:var(--gold)}.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.foot h2{color:#fff}.contact b{color:var(--gold);font-size:20px;display:block}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;color:var(--gt);min-height:44px;display:flex;align-items:center}
+.scroll{overflow-x:auto}
+@media(max-width:900px){.hero,.cgrid,.foot .wrap{grid-template-columns:minmax(0,1fr)}.hero img{height:320px}.hero{min-height:0}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.vs{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media print{@page{size:letter;margin:.4in}body{font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding:18px 8px}.hero{grid-template-columns:1.15fr 1fr;min-height:0}.hero img{height:100%;min-height:360px}.hero .txt{padding:22px}.hero h1{font-size:30px}.price{font-size:30px;white-space:normal}.pill b{font-size:16px}
+.comps{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.comp{break-inside:avoid}.ph{overflow:hidden;height:150px}.ph img{height:150px}
+.nav,.reset,input[type=range]{display:none}.gal{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.gal figure{flex:none}.gal img{height:150px}.row{padding:4px 0}.cgrid{grid-template-columns:1fr 1.3fr;gap:16px}
+details>*{display:block}summary{display:none}.grid3{grid-template-columns:repeat(3,1fr)}.foot .wrap{grid-template-columns:1.3fr 1fr}
+section{break-inside:auto}.card,.side,.fig,.bars,table{break-inside:avoid}.calc{break-before:page}.loc img{max-height:420px;object-fit:contain}}
+@media(prefers-reduced-motion:no-preference){.side .big{transition:color .3s}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="hero"><div class="txt">
+<div class="brand">PHILLIPS REAL ESTATE · BILL &amp; ANDREW PHILLIPS · SINCE 1959</div>
+<h1>Your options for 820 Casanova #76</h1>
+<div class="addr">Cypress Park · Monterey, CA 93940</div>
+<p>Prepared for Vanessa · December 1, 2026</p>
+<div class="mute" style="color:#cfe3c4;font-size:14px">Estimated market value</div>
+<div class="price">$435,000 – $440,000</div>
+<div style="font-size:20px;font-weight:800;color:#fff">Recommended list price: <span style="color:var(--gold)">$434,900</span></div>
+<div class="pills"><div class="pill"><b>$485K</b><span>Last 1BR sale · Apr 2026 · 280 days</span></div>
+<div class="pill"><b>$459–460K</b><span>Competing 1BRs, still unsold</span></div></div>
+</div><img src="img/hero.jpg" alt="Living room of 820 Casanova #76 with wood floors"></section>
+
+<section class="band" style="padding-bottom:0"><div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap"><h2>820 Casanova #76</h2>
+<div class="nav"><button class="nb" id="gpv" aria-label="Previous photo">‹</button><button class="nb" id="gnx" aria-label="Next photo">›</button></div></div>
+<p class="mute">1 bed · 1 bath · 598 sq ft · ground floor · Building C, steps from the pool. Granite and stainless kitchen, full-size washer/dryer, laminate floors, private patio.</p>
+<div class="gal" id="gal" tabindex="0">
+<figure><img src="img/s1.jpg" alt="Building exterior"><figcaption>Building C exterior</figcaption></figure>
+<figure><img src="img/s2.jpg" alt="Patio view toward the pool"><figcaption>Private patio, looking toward the pool</figcaption></figure>
+<figure><img src="img/s3.jpg" alt="Living and dining room"><figcaption>Living and dining room</figcaption></figure>
+<figure><img src="img/s4.jpg" alt="Kitchen with granite and stainless"><figcaption>Kitchen: granite, stainless, full-size washer/dryer</figcaption></figure>
+<figure><img src="img/s5.jpg" alt="Bedroom"><figcaption>Bedroom</figcaption></figure>
+<figure><img src="img/s6.jpg" alt="Bathroom"><figcaption>Bath</figcaption></figure>
+</div><p class="small">Photos from the unit's 2025 listing.</p></div></section>
+
+<section class="band trust"><div class="wrap"><p><b>We know Cypress Park from the inside.</b> In 2010 Bill was Cypress Park's on-site sales manager and sold most of the units for the Bankruptcy Trustee during the financial meltdown. Terra Vista HOA Management has managed the association for the 16 years since.</p></div></section>
+
+<section class="band"><div class="wrap">
+<h2>The market has reset to the high $430s</h2>
+<p class="mute" style="max-width:820px">Apart from one 1-bedroom that took 280 days to sell, no Cypress Park 1-bedroom has sold at $475K or more in 18 months. Listings at $459K–$460K are sitting. Priced under $435,000, #76 becomes the best deal in Cypress Park.</p>
+<div class="grid3">
+<div class="card grn"><h3>What's selling</h3><p>One 1-bedroom closed in 2026: #75 at <b>$485,000</b> in April, after 280 days and a cut from $500K. In October the 2-bedroom Edgewood #61 closed at the same $485K after starting at $589K.</p></div>
+<div class="card red"><h3>Where buyers stop</h3><p>#108, the same Big Sur plan, has sat <b>220 days</b> and is down to $460K. #41 was canceled at $489,900 and relisted at <b>$459K</b>. #97 was canceled at $475K. #76's 2025 listing expired at $475K.</p></div>
+<div class="card gld"><h3>#76's edge</h3><p>Better finishes than #108 (granite, stainless, full-size washer/dryer) and a ground-floor spot near the pool. Priced under $435,000, it becomes the best deal in the complex.</p></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap"><h2>The comparables</h2>
+<div class="nav"><button class="nb" id="pv" aria-label="Previous comparable">‹</button><button class="nb" id="nx" aria-label="Next comparable">›</button></div></div>
+<p class="small">Swipe each card's photos. All are 1-bedroom units inside Cypress Park.</p>
+<div class="comps" id="comps" tabindex="0"></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Unit</th><th>Status</th><th class="n">Sq ft</th><th class="n">List</th><th class="n">Sold</th><th class="n">Days</th><th>Role</th></tr></thead><tbody id="tbl"></tbody></table></div>
+<p class="small">Only the matching sold 1-bedroom drives the value. Active, canceled and expired listings show where buyers stop paying. The 2-bedroom #61 is context only. Source: MLSListings via Moxi, as of 11/30/2026. #76 square footage per MLS (598).</p>
+<div class="loc"><img src="img/locator.jpg" alt="Cypress Park site plan with the subject and comparables pinned"></div>
+</div></section>
+
+<section class="band calc" id="calc"><div class="wrap">
+<h2>Sell now, or hold and rent?</h2>
+<p class="mute" style="max-width:820px">Move the sliders to test your own assumptions. The starting values match the presentation: $440K today, 5% yearly appreciation, $2,500 rent rising 4% a year, HOA dues rising at least 3% a year, managed by Bill &amp; Andrew Phillips at 8.5%.</p>
+<div class="cgrid">
+<div class="ctl">
+<div class="row"><label for="v">Sale price today <output id="vO"></output></label><input id="v" type="range" min="400000" max="480000" step="2500" value="440000"></div>
+<div class="row"><label for="g">Yearly appreciation <output id="gO"></output></label><input id="g" type="range" min="0" max="7" step="0.5" value="5"></div>
+<div class="row"><label for="r">Starting rent / month <output id="rO"></output></label><input id="r" type="range" min="2200" max="3000" step="50" value="2500"></div>
+<div class="row"><label for="rg">Yearly rent increase <output id="rgO"></output></label><input id="rg" type="range" min="0" max="6" step="0.5" value="4"></div>
+<div class="row"><label for="y">Years to hold <output id="yO"></output></label><input id="y" type="range" min="1" max="15" step="1" value="7"></div>
+<div class="row"><label for="hg">HOA dues increase / yr <output id="hgO"></output></label><input id="hg" type="range" min="3" max="10" step="0.5" value="3"></div>
+<div class="row"><label for="ir">If sale cash is invested, it earns <output id="irO"></output></label><input id="ir" type="range" min="0" max="6" step="0.5" value="4"></div>
+<div class="row"><label for="b">Current loan balance</label><input id="b" type="number" inputmode="numeric" step="1000" value="313058"><div class="small">Estimate. Enter the payoff from your lender's statement.</div></div>
+<button class="reset" id="rs">Reset to presentation values</button>
+<p class="small">Fixed: PITI $2,647.23/mo (P&amp;I $2,093.73 at an assumed 6.875%), HOA $490/mo to start, 8.5% management, $50/mo vacancy and repair reserve, 6% selling costs.</p>
+</div>
+<div>
+<div class="vs"><div class="side s"><div class="mute">Sell now: cash in hand</div><div class="big" id="sN"></div><div class="small" id="sN2"></div></div>
+<div class="side h"><div class="mute" id="hL"></div><div class="big" id="hN"></div><div class="small" id="hN2"></div></div></div>
+<div class="verdict" id="vd"></div>
+<div class="fig"><svg id="ch" role="img" aria-label="Equity over time, sell now versus hold"></svg></div>
+<div class="bars"><b style="color:var(--gt)">Monthly cash flow while renting</b><div id="cf"></div><p class="small" id="cfn"></p></div>
+</div></div>
+<details open><summary>Year-by-year detail</summary><div class="scroll"><table><thead><tr><th>Year</th><th class="n">Rent</th><th class="n">Cash flow/mo</th><th class="n">Cash in to date</th><th class="n">Value</th><th class="n">Loan</th><th class="n">Net if sold</th></tr></thead><tbody id="yr"></tbody></table></div></details>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Before you decide</h2>
+<div class="grid3">
+<div class="card"><h3>Appreciation drives the answer</h3><p>Holding only pays if values rise. #76's value is about 11% below your February 2025 purchase price. Try 0–3% on the slider to see the downside.</p></div>
+<div class="card"><h3>Cash cushion</h3><p>Renting costs about $900 a month out of pocket in year one. HOA dues rise every year and special assessments happen. A rental needs reserves.</p></div>
+<div class="card"><h3>Taxes</h3><p>Selling at a loss and converting to a rental (depreciation, deductibility of a later loss) have different tax results. Review both with your CPA before deciding.</p></div></div>
+<p class="small" style="margin-top:16px">This is an illustration, not a guarantee of future value, rent or returns. Income taxes, depreciation and special assessments are not included.</p>
+</div></section>
+
+<section class="band foot"><div class="wrap">
+<div><h2>Sell or hold, we've got you.</h2>
+<p>Phillips Real Estate has served the Monterey Peninsula since 1959, three generations strong. We sell homes, manage rentals and manage 40+ homeowner associations, including Cypress Park. List at $434,900 to sell this winter, or let Bill &amp; Andrew manage #76 while it appreciates.</p>
+<p style="color:var(--gold);font-weight:700">Manage. Lease. Sell.</p></div>
+<div class="contact"><b>Bill &amp; Andrew Phillips</b>
+<p>Cell <a href="tel:8315953967">831-595-3967</a> · Office 831-372-8092<br><a href="mailto:bill@billandred.com">bill@billandred.com</a></p>
+<p class="small" style="color:#cfe3c4">Phillips Real Estate · 337 El Dorado St, Suite 3B, Monterey CA 93940<br>Bill Phillips DRE# 00625289 · Andrew Phillips DRE# 02061112 · CACM Certified</p></div>
+</div></section>
+
+<script>{
+const $=id=>document.getElementById(id);
+const C=[
+ {u:"#75",t:"sold",tl:"Sold · core comp",p:"$485,000",m:"Sold 4/21/26 · 280 days · listed $500K",s:637,l:"$500,000",sd:"$485,000",d:280,role:"Drives the value",n:"Updated ground floor in #76's own Building C. Even with 39 more sq ft it needed 280 days and a price cut.",ph:"c75"},
+ {u:"#108",t:"act",tl:"Active · ceiling",p:"$460,000",m:"Listed 4/24/26 at $500K · 220 days",s:598,l:"$460,000",sd:"—",d:220,role:"Same plan, unsold",n:"The same Big Sur plan and size as #76. Cut $40K and still unsold after seven months.",ph:"c108"},
+ {u:"#41",t:"act",tl:"Active · relisted",p:"$459,000",m:"Canceled at $489,900 · relisted · 40 days",s:506,l:"$459,000",sd:"—",d:40,role:"Relisted after cancel",n:"Smaller Aptos plan on the greenbelt. No buyer at $489,900, now back at $459K. Open house Sat 12/5.",ph:"c41"},
+ {u:"#97",t:"can",tl:"Canceled · ceiling",p:"$475,000",m:"Listed 10/23/25 at $499K · canceled 1/27/26",s:628,l:"$475,000",sd:"—",d:96,role:"No buyer at $475K",n:"End unit near the pool, 30 sq ft larger than #76. Could not sell at $475K.",ph:"c97"}];
+$("comps").innerHTML=C.map(c=>`<article class="comp"><div class="ph">${[1,2,3,4,5,6].map(i=>`<img loading="lazy" src="img/${c.ph}_${i}.jpg" alt="${c.u} photo ${i}">`).join("")}</div><div class="bd"><span class="tag t-${c.t}">${c.tl}</span><div class="pr">${c.p}</div><div class="small">820 Casanova ${c.u} · 1 bed · 1 bath · ${c.s} sq ft</div><div class="small">${c.m}</div><p style="font-size:14px">${c.n}</p></div></article>`).join("");
+const T=[...C,{u:"#76 (2025)",t:"can",tl:"Expired",s:598,l:"$475,000",sd:"—",d:198,role:"This unit's 2025 listing"},{u:"#61 (2BR)",t:"info",tl:"Sold · 2BR",s:884,l:"$499,999",sd:"$485,000",d:122,role:"Context only"}];
+$("tbl").innerHTML=`<tr class="subj"><td>#76 · subject</td><td>—</td><td class="n">598</td><td class="n" colspan="2">Value $435K–$440K · list $434,900</td><td class="n">—</td><td>Subject</td></tr>`+T.map(c=>`<tr><td>820 Casanova ${c.u}</td><td><span class="tag t-${c.t}">${c.tl}</span></td><td class="n">${c.s}</td><td class="n">${c.l}</td><td class="n">${c.sd}</td><td class="n">${c.d}</td><td>${c.role}</td></tr>`).join("");
+const cs=$("comps"),step=d=>cs.scrollBy({left:d*(cs.querySelector(".comp").offsetWidth+18),behavior:"smooth"});
+const gl=$("gal"),gs=d=>gl.scrollBy({left:d*(gl.querySelector("figure").offsetWidth+12),behavior:"smooth"});$("gpv").onclick=()=>gs(-1);$("gnx").onclick=()=>gs(1);gl.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gs(1);if(e.key==="ArrowLeft")gs(-1)});
+$("pv").onclick=()=>step(-1);$("nx").onclick=()=>step(1);cs.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+const PI=2093.73,PITI=2647.23,HOA=490,RES=50,PM=.085,SC=.06,RATE=.06875/12;
+const D={v:440000,g:5,r:2500,rg:4,y:7,hg:3,ir:4,b:313058};
+const ids=["v","g","r","rg","y","hg","ir"];
+const k=x=>(x<0?"-":"")+"$"+Math.round(Math.abs(x)/1000).toLocaleString()+"K",dd=x=>(x<0?"-":"")+"$"+Math.round(Math.abs(x)).toLocaleString();
+let S={};
+function model(){
+ const v=+$("v").value,g=$("g").value/100,r0=+$("r").value,rg=$("rg").value/100,Y=+$("y").value,hg=$("hg").value/100,ir=$("ir").value/100,b0=Math.max(0,+$("b").value||0);
+ const sell=v*(1-SC)-b0,rows=[];let b=b0,cum=0;
+ for(let y=1;y<=Y;y++){const rent=r0*(1+rg)**(y-1),hoa=HOA*(1+hg)**(y-1),cf=rent*(1-PM)-RES-PITI-hoa;
+  for(let m=0;m<12;m++){b=Math.max(0,b*(1+RATE)-PI)}cum+=cf*12;const val=v*(1+g)**y;rows.push({y,rent,cf,cum,val,b,net:val*(1-SC)-b+cum})}
+ return{v,g,Y,ir,sell,inv:sell*(1+ir)**Y,rows,last:rows[rows.length-1]}}
+function draw(){
+ const s=$("ch"),W=s.clientWidth,H=s.clientHeight;if(!W)return;const m=S,P={l:W<520?44:62,r:16,t:30,b:34};
+ const pts=[{y:0,n:m.sell,i:m.sell}].concat(m.rows.map(r=>({y:r.y,n:r.net,i:m.sell*(1+m.ir)**r.y})));
+ const vals=pts.flatMap(p=>[p.n,p.i,m.sell]),lo=Math.min(0,...vals),hi=Math.max(...vals)*1.08;
+ const X=y=>P.l+(W-P.l-P.r)*y/m.Y,Yp=v=>H-P.b-(H-P.t-P.b)*(v-lo)/(hi-lo||1);
+ let o="";for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4;o+=`<line x1="${P.l}" x2="${W-P.r}" y1="${Yp(v)}" y2="${Yp(v)}" stroke="currentColor" opacity=".12"/><text x="${P.l-6}" y="${Yp(v)+4}" text-anchor="end" font-size="11" fill="currentColor" opacity=".7">${k(v)}</text>`}
+ pts.forEach(p=>{if(W>=520||p.y%2===0)o+=`<text x="${X(p.y)}" y="${H-12}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${p.y===0?"Today":"Yr "+p.y}</text>`});
+ const path=f=>pts.map((p,i)=>(i?"L":"M")+X(p.y)+" "+Yp(f(p))).join(" ");
+ o+=`<path d="${path(p=>m.sell)}" stroke="#b0392f" stroke-width="2.5" fill="none"/><path d="${path(p=>p.i)}" stroke="#c9a227" stroke-width="2" stroke-dasharray="6 5" fill="none"/><path d="${path(p=>p.n)}" stroke="#548235" stroke-width="3.5" fill="none"/>`;
+ o+=`<text x="${P.l}" y="18" font-size="12" font-weight="700" fill="#548235">● Hold &amp; rent (net)</text><text x="${P.l+(W<520?118:150)}" y="18" font-size="12" font-weight="700" fill="#c9a227">● Sell &amp; invest</text><text x="${P.l+(W<520?210:262)}" y="18" font-size="12" font-weight="700" fill="#b0392f">● Sell now</text>`;
+ s.innerHTML=o}
+function run(){
+ $("vO").textContent=dd(+$("v").value);$("gO").textContent=$("g").value+"%";$("rO").textContent=dd(+$("r").value);$("rgO").textContent=$("rg").value+"%";$("yO").textContent=$("y").value+($("y").value==="1"?" yr":" yrs");$("hgO").textContent=$("hg").value+"%";$("irO").textContent=$("ir").value+"%";
+ S=model();const L=S.last,adv=L.net-S.sell,advI=L.net-S.inv,pk=-Math.min(0,...S.rows.map(r=>r.cum));
+ $("sN").textContent=k(S.sell);$("sN2").textContent=`${k(S.inv)} after ${S.Y} yr${S.Y>1?"s":""} if invested at ${$("ir").value}%`;
+ $("hL").textContent=`Hold & rent ${S.Y} year${S.Y>1?"s":""}: net`;$("hN").textContent=k(L.net);$("hN2").textContent=`Value ${k(L.val)} · cash put in ${k(-Math.min(0,L.cum))}`;
+ $("vd").innerHTML=adv>=0?`Holding comes out <b>${k(adv)} ahead</b> of cash in hand, and ${advI>=0?`<b>${k(advI)} ahead</b>`:`<b>${k(-advI)} behind</b>`} of investing the sale proceeds. Cost: up to <b>${k(pk)}</b> out of pocket along the way.`:`At these settings, holding is <b>${k(-adv)} behind</b> selling now, after up to <b>${k(pk)}</b> out of pocket.`;
+ const mx=Math.max(...S.rows.map(r=>Math.abs(r.cf)),1);
+ $("cf").innerHTML=S.rows.map(r=>`<div class="bar"><span style="text-align:left;font-weight:400">Yr ${r.y}</span><i style="width:${Math.max(2,Math.abs(r.cf)/mx*100)}%;background:${r.cf<0?"#b0392f":"#548235"}"></i><span style="color:${r.cf<0?"#b0392f":"var(--gt)"}">${dd(r.cf)}</span></div>`).join("");
+ const be=(PITI+HOA+RES)/(1-PM);$("cfn").textContent=`Costs are $${(PITI+HOA).toLocaleString(undefined,{maximumFractionDigits:0})}/mo (PITI + HOA). Rent would need to be about ${dd(be)}/mo today to break even.`;
+ $("yr").innerHTML=S.rows.map(r=>`<tr><td>Year ${r.y}</td><td class="n">${dd(r.rent)}</td><td class="n">${dd(r.cf)}</td><td class="n">${dd(r.cum)}</td><td class="n">${dd(r.val)}</td><td class="n">${dd(r.b)}</td><td class="n">${dd(r.net)}</td></tr>`).join("");
+ draw()}
+ids.concat("b").forEach(i=>$(i).addEventListener("input",run));
+$("rs").onclick=()=>{Object.entries(D).forEach(([a,v])=>$(a).value=v);run()};
+const ro=new ResizeObserver(draw);ro.observe($("ch"));run();
+addEventListener("beforeprint",draw);matchMedia("print").addEventListener("change",draw);
+}</script></body></html>
