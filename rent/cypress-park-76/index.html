@@ -233,7 +233,7 @@ footer b{color:#e9efe2;font-weight:600}
     <nav aria-label="Sections">
       <a href="#residence">The condo</a>
       <a href="#gallery">Gallery</a>
-      <a href="#tour" data-needs="tour">3D tour</a>
+      <a href="#tour" data-needs="tour">3D tour &amp; plan</a>
       <a href="#lease">Lease details</a>
       <a href="#community">Cypress Park</a>
       <a class="btn btn-gold" href="#contact">Schedule a showing</a>
@@ -308,12 +308,12 @@ footer b{color:#e9efe2;font-weight:600}
     <div class="stage" id="tourStage">
       <div class="facade" style="background-image:url(img/hero.jpg)">
         <div>
-          <a class="play" id="tourPlay" href="#" target="_blank" rel="noopener" aria-label="Start the 3D tour">START</a>
+          <a class="play" id="tourPlay" href="https://tour.giraffe360.com/3005e28963f748118601b5f3f9705762/?nocookie" target="_blank" rel="noopener" aria-label="Start the 3D tour">START</a>
           <h3>Step inside #76</h3>
         </div>
       </div>
     </div>
-    <div class="under"><span class="muted">Tour by Giraffe360</span><a id="tourLink" href="#" target="_blank" rel="noopener">Open the tour in a new tab &rarr;</a></div>
+    <div class="under"><span class="muted">Tour by Giraffe360</span><span style="display:flex;gap:22px;flex-wrap:wrap"><a id="tourLink" href="https://tour.giraffe360.com/3005e28963f748118601b5f3f9705762/?nocookie" target="_blank" rel="noopener">Open the tour in a new tab &rarr;</a><a href="https://my.giraffe360.com/3dflp/hxbyf3g" target="_blank" rel="noopener">View the 3D floor plan &rarr;</a></span></div>
   </div>
 </section>
 
@@ -437,7 +437,7 @@ footer b{color:#e9efe2;font-weight:600}
 var GHL_WEBHOOK = "";        // Listing Launch rental-leads webhook goes here once built in Go High Level
 var APPLY_URL = "";          // AppFolio online application for #76
 var TOUR_URL = "https://tour.giraffe360.com/3005e28963f748118601b5f3f9705762/?nocookie";           // Giraffe360 tour link
-var PLAN3D_URL = "";         // Giraffe360 3D floor plan link
+var PLAN3D_URL = "https://my.giraffe360.com/3dflp/hxbyf3g";         // Giraffe360 3D floor plan link
 var HAS_PLAN = false;        // true once img/floorplan-2d.png is in
 var HAS_COMMUNITY = true;    // true once communities/cypress-park/img is in
 var PHOTOS = [               // [file, caption, size] from the Giraffe360 stills, Dec 4 2026
