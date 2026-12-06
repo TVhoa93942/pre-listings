@@ -269,15 +269,15 @@ footer b{color:#e9efe2;font-weight:600}
         <p class="eyebrow">The condo</p>
         <h2>Ground floor, <em>steps from the pool.</em></h2>
         <p>#76 is on the ground floor of Building C, so there are no stairs to climb with groceries, and parking is close by. The private patio looks out toward the pool and the lawns and gardens between the buildings.</p>
-        <p>The kitchen has been remodeled with granite counters and stainless appliances. Laminate floors run through the living areas, and a full-size washer and dryer are right in the unit.</p>
+        <p>The kitchen has been remodeled with granite counters, wood cabinets, and a stainless range and microwave. Laminate floors run through the living areas, and a full-size washer and dryer are right in the unit.</p>
         <p>One bedroom, one bath, and about 635 square feet, inside a gated community with a pool, spa, clubhouse and barbecue area.</p>
         <p><a class="btn btn-dark" href="#gallery">See every room</a></p>
       </div>
-      <div class="frame"><img src="img/lead.jpg" alt="820 Casanova #76" loading="lazy" id="leadImg"></div>
+      <div class="frame"><img src="img/pool-lawn.jpg" alt="Lawn and walkway beside the Cypress Park pool, near #76" loading="lazy" id="leadImg"></div>
     </div>
     <ul class="feats">
       <li><b>Ground floor</b><span>Building C, no stairs, and close to parking.</span></li>
-      <li><b>Remodeled kitchen</b><span>Granite counters and stainless appliances.</span></li>
+      <li><b>Remodeled kitchen</b><span>Granite counters, stainless range and microwave.</span></li>
       <li><b>Washer and dryer</b><span>Full-size, in the unit.</span></li>
       <li><b>Private patio</b><span>Looks toward the pool and common gardens.</span></li>
       <li><b>Easy-care floors</b><span>Laminate through the living areas.</span></li>
@@ -415,7 +415,7 @@ footer b{color:#e9efe2;font-weight:600}
 <footer>
   <div class="wrap">
     <p><b>Phillips Real Estate &middot; Phillips Property Management</b> &middot; 337 El Dorado Street, Suite 3B, Monterey, CA 93940 &middot; (831) 372-8092 &middot; DRE #00625289<br>Bill Phillips, DRE #00625289 &middot; Andrew Phillips, DRE #02061112</p>
-    <p>820 Casanova Avenue #76, Monterey, CA 93940. Rent, deposit, availability and terms are subject to change. Information is deemed reliable but is not guaranteed. Square footage, dimensions and features are approximate and should be independently verified. Community photographs show the Cypress Park common areas. Equal Housing Opportunity.</p>
+    <p>820 Casanova Avenue #76, Monterey, CA 93940. Rent, deposit, availability and terms are subject to change. Information is deemed reliable but is not guaranteed. Square footage, dimensions and features are approximate and should be independently verified. Community photographs show the Cypress Park common areas and nearby park, and some were taken in earlier years. Equal Housing Opportunity.</p>
   </div>
 </footer>
 
@@ -439,10 +439,15 @@ var APPLY_URL = "";          // AppFolio online application for #76
 var TOUR_URL = "";           // Giraffe360 tour link
 var PLAN3D_URL = "";         // Giraffe360 3D floor plan link
 var HAS_PLAN = false;        // true once img/floorplan-2d.png is in
-var HAS_COMMUNITY = false;   // true once communities/cypress-park/img is in
-var PHOTOS = [               // [file, caption, size] filled from the Giraffe360 stills
+var HAS_COMMUNITY = true;    // true once communities/cypress-park/img is in
+var PHOTOS = [               // [file, caption, size] from the Giraffe360 stills, Dec 4 2026
+  ["pool-lawn","Pool and lawn","big"],["hero","Living and dining room","wide"],["living","Living room",""],["living2","Living room",""],
+  ["living3","Living room toward the entry","wide"],["dining","Dining area","wide"],["kitchen","Kitchen and washer/dryer","big"],
+  ["kitchen2","Kitchen",""],["bedroom","Bedroom",""],["bbq","Barbecue area","wide"]
 ];
 var COMMUNITY = [            // community mosaic, communities/cypress-park/img
+  ["lawn.jpg","Lawn and pool fence between the buildings","Grounds"],["entrance-sm.jpg","Cypress Park entrance sign on Casanova Avenue","Entrance"],
+  ["pool-sm.jpg","Community pool","Pool"],["walkway-sm.jpg","Paver walkway and lawns between the buildings","Walkways"],["park-sm.jpg","City of Monterey Casanova-Oak Knoll Neighborhood Park next door","Park next door"]
 ];
 // ---------------------------------------------------------------------
 (function(){
